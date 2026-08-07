@@ -20,3 +20,7 @@ rw_dir_file(system_app, sysfs_vibrator)
 r_dir_file(system_app, sysfs_zram)
 
 allow system_app cgroup:dir search;
+
+hal_client_domain(system_app, hal_health)
+hal_client_domain(system_app, hal_memtrack)
+hal_client_domain(system_app, hal_power)
