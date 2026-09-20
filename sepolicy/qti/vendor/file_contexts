@@ -1,4 +1,4 @@
-# Alert Slider
+	# Alert Slider
 /vendor/bin/tri-state-key-calibrate    u:object_r:tri-state-key-calibrate_exec:s0
 
 # Audio Amplifier
@@ -58,6 +58,8 @@
 /(odm|vendor/odm)/bin/hw/dolbycodec2         u:object_r:mediacodec_exec:s0
 /(odm|vendor/odm)/bin/hw/dvs-hal-service     u:object_r:hal_dvs_default_exec:s0
 /(odm|vendor/odm)/bin/hw/dvs-aidl-service    u:object_r:hal_dolby_dvs_aidl_exec:s0
+# DSP
+/mnt/vendor/dsp/fastrpc_shell_3    u:object_r:public_adsprpcd_file:s0
 
 # Engineering
 /mnt/vendor/persist/engineermode(/.*)?    u:object_r:vendor_persist_engineer_file:s0
