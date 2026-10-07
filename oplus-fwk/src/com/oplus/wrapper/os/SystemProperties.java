@@ -25,4 +25,8 @@ public class SystemProperties {
     public static void set(String key, String val) {
         android.os.SystemProperties.set(key, val);
     }
+
+    public static long getLong(String key, long def) {
+        return android.os.SystemProperties.getLong(key, def);
+    }
 }
