@@ -38,16 +38,11 @@ public class OplusBuild {
     public static class VERSION {
         public static final String RELEASE = "V12.1";
         public static final int SDK_VERSION = getOplusOSVERSION();
-        public static final int SDK_SUB_VERSION = 19;
+        public static final int SDK_SUB_VERSION = 2;
     }
 
     public static int getOplusOSVERSION() {
-        for (int i = VERSIONS.length - 2; i >= 0; i--) {
-            if (!TextUtils.isEmpty(VERSION.RELEASE) && VERSION.RELEASE.startsWith(VERSIONS[i])) {
-                return i + 1;
-            }
-        }
-        return 23;
+        return 40;
     }
 
     public static boolean setDeviceName(String name) {
