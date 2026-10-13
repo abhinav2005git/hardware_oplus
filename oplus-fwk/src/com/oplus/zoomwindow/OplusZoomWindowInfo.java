@@ -5,6 +5,19 @@ import android.os.Parcelable;
 
 public class OplusZoomWindowInfo implements Parcelable {
 
+    public boolean windowShown;
+    public String cpnName;
+    public android.os.Bundle extension;
+    public int inputMethodType;
+    public boolean inputShow;
+    public int lastExitMethod;
+    public String lockPkg;
+    public int lockUserId;
+    public int rotation;
+    public String zoomPkg;
+    public android.graphics.Rect zoomRect;
+    public int zoomUserId;
+
     public static final Parcelable.Creator<OplusZoomWindowInfo> CREATOR =
             new Parcelable.Creator<OplusZoomWindowInfo>() {
 

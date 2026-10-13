@@ -87,4 +87,6 @@ public class OplusActivityTaskManager extends OplusBaseActivityTaskManager imple
             reply.recycle();
         }
     }
+
+    public void invalidateSnapshotForSurfacePreview(java.lang.String p0) throws android.os.RemoteException { }
 }
