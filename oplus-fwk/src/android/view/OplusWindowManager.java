@@ -30,4 +30,12 @@ public class OplusWindowManager {
 
     public void unregisterOplusWindowStateObserver(
             android.view.IOplusWindowStateObserver observer) throws android.os.RemoteException {}
+
+    public void getFocusedWindowFrame(android.graphics.Rect frame)
+            throws android.os.RemoteException {}
+
+    public java.util.List<android.graphics.Rect> getSplitAreaRegion()
+            throws android.os.RemoteException {
+        return new java.util.ArrayList<>();
+    }
 }
