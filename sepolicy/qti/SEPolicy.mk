@@ -10,6 +10,12 @@ BOARD_VENDOR_SEPOLICY_DIRS += \
     hardware/oplus/sepolicy/qti/vendor \
     hardware/oplus/sepolicy/qti/vendor/$(SEPOLICY_PLATFORM)
 
+# Qualcomm ships the diag-router policy for userdebug/eng only; add ours on user builds.
+ifeq ($(TARGET_BUILD_VARIANT),user)
+BOARD_VENDOR_SEPOLICY_DIRS += \
+    hardware/oplus/sepolicy/qti/vendor/user
+endif
+
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     hardware/oplus/sepolicy/qti/private \
     hardware/oplus/sepolicy/qti/private/$(SEPOLICY_PLATFORM)

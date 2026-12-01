@@ -2,8 +2,8 @@
 # /vendor/etc/init/vendor.qti.diag.rc). Qualcomm only ships its policy for
 # userdebug/eng (device/qcom/sepolicy_vndr/legacy-um/generic/vendor/test), so a
 # user build has no domain for it and init refuses to start it. Same type names
-# as Qualcomm uses, declared only on user builds so the two never collide.
-ifelse(target_build_variant, `user', `
+# as Qualcomm uses; this directory is only added on user builds (SEPolicy.mk) so
+# the two never collide.
 type vendor_diag-router, domain;
 type vendor_diag-router_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(vendor_diag-router)
@@ -30,4 +30,3 @@ allow vendor_diag-router vendor_mhi_diag_device:chr_file rw_file_perms;
 # the router socket now that the kernel /dev/diag is gone. Same set Qualcomm
 # allows, minus app domains.
 allow { domain -coredomain -appdomain -hal_configstore -vendor_init } vendor_diag-router:unix_stream_socket connectto;
-')
