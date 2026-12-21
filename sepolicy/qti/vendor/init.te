@@ -1,1 +1,4 @@
 allow init vendor_reserve_partition:{ blk_file lnk_file } relabelto;
+
+# Kernel Manager: swappiness picked by the user
+allow init vendor_proc_swappiness:file w_file_perms;
