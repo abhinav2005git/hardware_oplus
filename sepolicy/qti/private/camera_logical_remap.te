@@ -1,0 +1,5 @@
+# DeviceSettings sets the logical multi-camera switch and the per-app picks;
+# cameraserver and the apps' own framework code read them.
+system_internal_prop(camera_logical_remap_prop)
+set_prop(system_app, camera_logical_remap_prop)
+get_prop(coredomain, camera_logical_remap_prop)

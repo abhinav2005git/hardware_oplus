@@ -102,3 +102,9 @@ ro.product.marketname            u:object_r:exported_system_prop:s0
 # WCNSS
 ro.vendor.vold.serialno                               u:object_r:vendor_vold_prop:s0
 vendor.vold.serialno                                  u:object_r:vendor_vold_prop:s0
+
+# cameraserver: camera "0" is the logical multi-camera for apps
+ro.camera.logical_remap.packages u:object_r:camera_config_prop:s0 exact string
+ro.camera.logical_remap.id       u:object_r:camera_config_prop:s0 exact string
+persist.sys.camera_logical_remap u:object_r:camera_logical_remap_prop:s0 exact bool
+persist.sys.camera_remap.        u:object_r:camera_logical_remap_prop:s0
