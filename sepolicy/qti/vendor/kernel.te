@@ -3,4 +3,4 @@ allow kernel vendor_file:file r_file_perms;
 # CONFIG_DEVTMPFS (Droidspaces): kdevtmpfs mirrors every device node into the kernel's own
 # devtmpfs, where the folders and nodes are labeled device.
 allow kernel device:dir create_dir_perms;
-allow kernel device:{ chr_file blk_file } { create getattr setattr unlink };
+allow kernel device:chr_file { create getattr setattr unlink };
