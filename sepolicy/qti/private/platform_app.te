@@ -1,0 +1,2 @@
+# OnePlus Gallery reads the touch properties (alwayson, tpic, game mode) when it starts.
+get_prop(platform_app, system_oplus_touch_prop)
